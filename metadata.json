@@ -1,0 +1,6 @@
+{
+  "name": "ディズニー食べ歩きツアー",
+  "description": "東京ディズニーランド・東京ディズニーシー・イクスピアリの食べ歩きフード＆レストランをスマホ片手で探せるガイドアプリ",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
